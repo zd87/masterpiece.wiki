@@ -4,9 +4,9 @@ There are companies that offer solutions to manage user rights. The most known a
 However they share common disadvantages.
 # Competitors' mutual disadvantages
 * **Monthly fee.** 
-Longterm engagement with a third party service will result in a significant bill to pay. 
+Longterm engagement with a third party service will amount to a significant figure. 
 * **Extensive features.**
-Although having a wide range of features plays to competitors' advantage, not all of them are specifically suted for a client. It is of course possible not to use features that are not relevant for one's purposes but they are not deducted from the final price.
+Although having a wide range of features plays to competitors' advantage, not all of them are specifically suited for a client. It is of course possible not to use features that are not relevant for one's purposes but they are not deducted from the final price.
 * **Dependency.**
 Even though the competitors claim to be reliable and reactive, when one deals with sensible data they cannot afford the risk of malfunction. And in case of which they would prefer an immediate intervention. Migration to another company could be an issue in the future as well.
 
