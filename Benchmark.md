@@ -1,6 +1,10 @@
 # Competitors
 There are companies that offer solutions to manage user rights. The most known are:
-<img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/competitors.png" height=150px />
+<br/>
+<img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/auth0.png" height=80px />
+<img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/jumpCloud.png" height=80px />
+<img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/okta.png" height=50px width="140"/>
+<br/>
 However they share common disadvantages.
 # Competitors' mutual disadvantages
 * **Monthly fee.** 
