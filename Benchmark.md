@@ -1,5 +1,5 @@
 # Competitors
-There are companies that offer solutions to manage user rights. The most known are:
+There are companies that offer solutions for user management. The most known are:
 <br/>
 <img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/auth0.png" height=80px />
 <img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/jumpCloud.png" height=80px />
