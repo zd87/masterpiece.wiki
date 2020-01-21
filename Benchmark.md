@@ -17,6 +17,7 @@ Even though the competitors claim to be reliable and reactive, when one deals wi
 # Advantages of Masterpiece
 * **Less expensive.** 
 Longterm it is less expensive to allocate space on a proper server then to rent from a third company. 
+* **Independant.** The company has a total control over the application and can resolve any issues quicker and more efficiently including the issues in the code. 
 * **Custom made.**
 Masterpiece serves the exact needs of the company.
 * **Flexible and evolutive.**
