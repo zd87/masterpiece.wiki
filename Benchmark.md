@@ -21,3 +21,6 @@ Longterm it is less expensive to allocate space on a proper server then to rent 
 Masterpiece serves the exact needs of the company.
 * **Flexible and evolutive.**
 The application can be updated as the company's needs evolve.
+
+# Conclusion
+In this particular case, since the company in question works with sensitive data, has international clients and owns its proper servers, it is more advantageous in terms of budget, security and relevance to develop its own application to manage users and invoicing rather than rely on third party solutions.
