@@ -1,6 +1,6 @@
 # Competitors
 There are companies that offer solutions to manage user rights. The most known are:
-![](https://github.com/zd87/masterpiece/blob/master/assets/competitors/competitors.png)
+<img src="https://github.com/zd87/masterpiece/blob/master/assets/competitors/competitors.png" height=150px />
 However they share common disadvantages.
 # Competitors' mutual disadvantages
 * **Monthly fee.** 
