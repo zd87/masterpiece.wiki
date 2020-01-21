@@ -1,0 +1,19 @@
+# Competitors
+There are companies that offer solutions to manage user rights. The most known are:
+![](https://github.com/zd87/masterpiece/blob/master/assets/competitors/competitors.png)
+However they share common disadvantages.
+# Competitors' mutual disadvantages
+* **Monthly fee.** 
+Longterm engagement with a third party service will result in a significant bill to pay. 
+* **Extensive features.**
+Although having a wide range of features plays to competitors' advantage, not all of them are specifically suted for a client. It is of course possible not to use features that are not relevant for one's purposes but they are not deducted from the final price.
+* **Dependency.**
+Even though the competitors claim to be reliable and reactive, when one deals with sensible data they cannot afford the risk of malfunction. And in case of which they would prefer an immediate intervention. Migration to another company could be an issue in the future as well.
+
+# Advantages of Masterpiece
+* **Less expensive.** 
+Longterm it is less expensive to allocate space on a proper server then to rent from a third company. 
+* **Custom made.**
+Masterpiece serves the exact needs of the company.
+* **Flexible and evolutive.**
+The application can be updated as the company's needs evolve.
