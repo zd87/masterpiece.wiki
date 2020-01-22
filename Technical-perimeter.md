@@ -4,7 +4,8 @@ The company has specific requirements for its applications: <br/>
 * The design must be coherent with the company's corporate design
 * The choice of technology must be coherent with the technology the company uses, unless it is strongly irrelevent 
 # Front
-The company requires that the front is implemented with Vue.js framework in order to maintain the corporate style and architecture of code
+Vue.js is a reasonable choice for implementing the front-end. This compact framework allows to better organize the code and reuse components which reduces the weight of the application.
+
 # Back
 The main programming language at the company is Java with Ninja framework
 # Database
