@@ -6,6 +6,6 @@ The company has specific requirements for its applications: <br/>
 # Front
 The company requires that the front is implemented with Vue.js framework in order to maintain the corporate style and architecture of code
 # Back
-Java is the main programming language at the company with Ninja framework
+The main programming language at the company is Java with Ninja framework
 # Database
 ??? but not MySQL
