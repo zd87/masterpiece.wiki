@@ -1,6 +1,6 @@
 # Requirements
 The company has specific requirements for its applications: <br/>
-* It must be a web application, light weight and accessibly remotely
+* It must be a web application, light weight and accessible remotely
 * The design must be coherent with the company's corporate design
 * The choice of technology must be coherent with the technology the company uses, unless it is strongly irrelevent 
 # Front
