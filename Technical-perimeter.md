@@ -9,4 +9,4 @@ Vue.js is a reasonable choice for implementing the front-end. This compact frame
 # Back
 The main programming language at the company is Java with Spring framework
 # Database
-PostgreSQL
+The database of choice is PostgreSQL. It is free and open-source relational database, known for being flexible, reliable and performant.
