@@ -9,4 +9,4 @@ Vue.js is a reasonable choice for implementing the front-end. This compact frame
 # Back
 The main programming language at the company is Java with Spring framework
 # Database
-Postgres 
+PostgreSQL
