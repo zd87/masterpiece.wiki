@@ -7,6 +7,6 @@ The company has specific requirements for its applications: <br/>
 Vue.js is a reasonable choice for implementing the front-end. This compact framework allows to better organize the code and reuse components which reduces the weight of the application.
 
 # Back
-The main programming language at the company is Java with Ninja framework
+The main programming language at the company is Java with Spring framework
 # Database
 Postgres 
