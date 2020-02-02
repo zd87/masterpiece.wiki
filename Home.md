@@ -1,9 +1,9 @@
 
 Masterpiece is an custom made application designed to help a company to manage it's assets, to better organize the asset related data and to visualize the data in a clear and user friendly way.
 
-Masterpiece's interface allows to have a centralized vision of the data as well as fully manage it by adding, editting and deleting an asset.
+Masterpiece's interface allows to have a centralized vision of assets as well as fully manage them by adding, modifying and deleting data.
 
-The application is adapted to users with different needs as it allows to choose what data you want to see and which not.
+The application is adapted to users with different needs as it allows to choose which data you want to see and which not.
 .<br>
 .<br>
 .<br>
